@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projet SNT : Les Réseaux Sociaux</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #fce4ec; /* Fond rose très clair */
+            color: #880e4f; /* Texte bordeaux foncé */
+            margin: 0;
+            padding-bottom: 50px;
+            scroll-behavior: smooth; /* Navigation fluide entre les sections */
+        }
+
+        /* --- MENU DE NAVIGATION --- */
+        #menu-demo2, #menu-demo2 ul {
+            padding: 0;
+            margin: 0;
+            list-style: none;
+            text-align: center;
+        }
+
+        #menu-demo2 {
+            display: flex;
+            justify-content: center;
+            background-color: #ad1457;
+        }
+
+        #menu-demo2 li {
+            position: relative;
+            flex: 1;
+            max-width: 200px;
+        }
+
+        #menu-demo2 a {
+            text-decoration: none;
+            display: block;
+            padding: 15px 10px;
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        /* Couleurs différentes pour chaque onglet */
+        #menu-demo2 li:nth-child(1) { background-color: #f06292; } /* Rose pastel */
+        #menu-demo2 li:nth-child(2) { background-color: #ec407a; } /* Rose moyen */
+        #menu-demo2 li:nth-child(3) { background-color: #e91e63; } /* Rose vif */
+        #menu-demo2 li:nth-child(4) { background-color: #c2185b; } /* Rose foncé */
+
+        #menu-demo2 li:hover {
+            filter: brightness(1.1);
+        }
+
+        /* Sous-menus */
+        #menu-demo2 ul {
+            position: absolute;
+            z-index: 1000;
+            max-height: 0;
+            left: 0;
+            right: 0;
+            overflow: hidden;
+            background-color: #ad1457;
+            transition: max-height 0.4s ease;
+        }
+
+        #menu-demo2 li:hover ul {
+            max-height: 100px;
+        }
+
+        #menu-demo2 ul a {
+            padding: 10px;
+            font-size: 0.9em;
+            background-color: #880e4f;
+        }
+
+        /* --- CONTENU --- */
+        .contenu {
+            max-width: 850px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(173, 20, 87, 0.1);
+        }
+
+        header h1 {
+            text-align: center;
+            color: #ad1457;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            text-align: center;
+            font-weight: bold;
+            opacity: 0.7;
+        }
+
+        h2 {
+            color: #d81b60;
+            border-bottom: 3px solid #f8bbd0;
+            padding-bottom: 8px;
+            margin-top: 40px;
+        }
+
+        h3 {
+            color: #ad1457;
+            margin-top: 25px;
+        }
+
+        .section-texte {
+            line-height: 1.8;
+            font-size: 1.1em;
+        }
+
+        .image-cadre {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: #fff5f8;
+            border: 2px dashed #f8bbd0;
+            border-radius: 15px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .box-conseils {
+            border-left: 6px solid #ec407a;
+            padding: 20px;
+            background-color: #fff1f6;
+            border-radius: 0 15px 15px 0;
+            margin: 25px 0;
+        }
+
+        .box-conseils li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            background-color: #f8bbd0;
+            margin-top: 50px;
+        }
+
+        footer a {
+            color: #ad1457;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        strong {
+            color: #c2185b;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul id="menu-demo2">
+            <li>
+                <a href="#intro">ACCUEIL</a>
+                <ul>
+                    <li><a href="#intro">Définition</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#histoire">HISTOIRE</a>
+                <ul>
+                    <li><a href="#histoire">Dates Clés</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#dangers">DANGERS</a>
+                <ul>
+                    <li><a href="#harcelement">Sécurité</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#protection">CONSEILS</a>
+                <ul>
+                    <li><a href="#regles">Règles d'or</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <header style="margin-top: 50px;">
+        <h1>Guide des Réseaux Sociaux</h1>
+        <p>Projet SNT - Classe de Seconde</p>
+    </header>
+
+    <div class="contenu">
+        
+        <section id="intro" class="section-texte">
+            <h2>1. Qu'est-ce qu'un réseau social ?</h2>
+            <p>Un réseau social est une plateforme numérique qui permet aux individus de construire un profil public ou semi-public au sein d'un système, de gérer une liste d'utilisateurs avec lesquels ils partagent un lien, et de visualiser leurs activités.</p>
+        </section>
+
+        <section id="histoire" class="section-texte">
+            <h2>2. Un peu d'Histoire</h2>
+            <p>Depuis la fin des années 90, les réseaux sociaux ont révolutionné notre manière de communiquer.</p>
+            <div class="image-cadre">
+                <img src="r.png" alt="Frise chronologique des réseaux sociaux">
+                <p><i>L'évolution constante des interactions numériques.</i></p>
+            </div>
+        </section>
+
+        <section id="dangers" class="section-texte">
+            <h2>3. Les Dangers d'Internet</h2>
+            <h3 id="harcelement">Le Cyberharcèlement</h3>
+            <p>Le cyberharcèlement est une agression commise via les technologies numériques. Il peut prendre la forme d'insultes, de menaces ou de rumeurs diffusées sur les réseaux.</p>
+            
+            <h3>Les données personnelles</h3>
+            <p>La plupart des réseaux gratuits vivent de la <strong>publicité ciblée</strong>. En utilisant ces services, vous leur confiez une partie de votre vie privée.</p>
+        </section>
+
+        <section id="protection" class="section-texte">
+            <h2>4. Comment se protéger ?</h2>
+            <div class="box-conseils">
+                <ol id="regles">
+                    <li>Passez votre profil en mode <strong>PRIVÉ</strong>.</li>
+                    <li>Réfléchissez avant de poster (une image reste à vie).</li>
+                    <li>Ne communiquez jamais votre <strong>mot de passe</strong>, même à des amis.</li>
+                </ol>
+            </div>
+            <p style="text-align: center; color: #ad1457; font-weight: bold;">
+                🆘 Un problème ? Contactez le 3018 (gratuit et anonyme).
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        <a href="#menu-demo2">▲ Revenir au menu</a><br><br>
+        <p>© 2026 - Réalisé pour le cours de SNT</p>
+    </footer>
+
+</body>
+</html>
